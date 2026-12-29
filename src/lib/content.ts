@@ -18,7 +18,7 @@ export const profile = {
 export const metrics = [
   { value: 0.85, prefix: "R² ", decimals: 2, label: "Crop-yield model accuracy on satellite + climate data" },
   { value: 3, label: "Projects built end to end — analytics, ML and a live real-time app" },
-  { value: 8.8, suffix: "/10", decimals: 1, label: "CGPA through sixth semester, BTech CSE" },
+  { value: 8.72, suffix: "/10", decimals: 1, label: "CGPA through sixth semester, BTech CSE" },
   { value: 70, suffix: "+", label: "Problems solved on HackerRank, active on CodeChef" },
 ];
 
